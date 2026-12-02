@@ -399,7 +399,6 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ||paypro.nl/payproads/
 ||pdd-nos.nl/footer.html
 ||peoplesphere.be/img/logo/financemanagement.png$image
-||powerconnect.be^*/poweractie.jpg$3p
 ||prm03.wlresources.com/$script,3p
 ||promootjesite.nl/images/affliateBanner/
 ||promootjesite.nl/images/banners/
