@@ -1,10 +1,12 @@
-diff name:easydutch lines:61 checksum:21ae3623a9
+diff name:easydutch lines:69 checksum:9209d25c10
 d2 1
 a2 1
-! Last updated: Tue, 24 Nov 2026 06:33:21 +0000
+! Last updated: Wed, 02 Dec 2026 20:43:42 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.11.24.393.patch#easydutch
+! Diff-Path: patches/2026.12.2.1243.patch#easydutch
+d77 1
+d100 1
 a135 4
 ||ad.cw/AdvertisementImages$image,domain=ad.cw|antilliaansdagblad.com
 ||online-radio.nl/images/banner$image,1p
@@ -17,6 +19,8 @@ d305 1
 d307 2
 d311 1
 d349 1
+d400 1
+d459 1
 a501 20
 drimble.nl##.gpt-ad-host
 drimble.nl##[id^="drimble.nl_web_"]
@@ -60,3 +64,7 @@ a1257 1
 forum.scholieren.com###posts .thead:has-text(Advert)
 d1327 1
 d1388 1
+d1401 1
+d1466 1
+a1466 1
+/wp-content/uploads/*.gif$image,domain=geilverlangen.nl|lekkerewebcams.nl|onderdanigeman.nl|outdoor-sex.nl|poldersexverhalen.nl|seksmet.nl|seksreclame.nl|sexmeid.nl|sexmetvrouwen.nl|sproeiendekutjes.nl|thekinkyweb.nl|tiener-sexverhalen.nl|tubelight.nl|wraaksex.nl|zinomteneuken.nl

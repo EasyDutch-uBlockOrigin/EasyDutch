@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Tue, 24 Nov 2026 06:33:21 +0000
+! Last updated: Wed, 02 Dec 2026 20:43:42 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.11.24.393.patch#easydutch
+! Diff-Path: patches/2026.12.2.1243.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -74,7 +74,6 @@ _advertentieleaderboardhome.
 ||bdt9.net^$3p
 ||bannersimages.s-bol.com^$3p
 ||7mb.nl^$3p
-||pornokartel.nl^$3p
 ||adverteren.rd.nl^$strict3p
 ||adcdn.ster.nl^$3p
 ||believe-the-hype.be^$3p
@@ -97,7 +96,6 @@ _advertentieleaderboardhome.
 ||asp.unitedconsumers.com^$3p
 ||awin.com^$3p
 ||cashpartners.eu^$3p
-||cleafs.nl^$3p
 ||conversive.nl^$3p
 ||daisycon.com^$3p
 ||datingcash.eu^$3p
@@ -390,7 +388,6 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ||pen.nl/wp-content/uploads/*/*adv$image
 ||racesport.nl/wp-content/uploads/*/*.gif$image
 ||wegdamnieuws.nl/wp-content/uploads/*/*/*.gif$image
-||culturescope.nl/wp-content/uploads/2016/11/FAIRY-*.png$image
 /https\:\/\/nieuwsfiets\.nu\/wp-content\/uploads\/.*\/.*(?:banner-(?!mis|tip).*|\.gif)/
 ||msa.paginabanner.nl/banners/$image
 ||autosport.nl/images/banner$image
@@ -449,7 +446,6 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ||paypro.nl/payproads/
 ||pdd-nos.nl/footer.html
 ||peoplesphere.be/img/logo/financemanagement.png$image
-||powerconnect.be^*/poweractie.jpg$3p
 ||prm03.wlresources.com/$script,3p
 ||promootjesite.nl/images/affliateBanner/
 ||promootjesite.nl/images/banners/
@@ -1381,7 +1377,6 @@ gloednieuw.nl##.vc_raw_html.td_block_wrap.wpb_wrapper
 transfermarkt.nl##.werbung
 mannennieuws.nl##.widget:has(img[src*="banner"])
 rtvideaal.nl##.widget_random_banner_widget
-culturescope.nl##.widget_sp_image:has([onclick^="javascript:window.open("] > img[width][height])
 camping-frankrijk.nl##[class$="container"]:has([id*="HyperLinkBanner"])
 amusement.tv,beurs.tv,cultuur.tv,formule1.tv,gamen.tv,geloof.tv,gezondheid.tv,informatief.tv,jongeren.tv,kennis.tv,kinderen.tv,kook.tv,lachen.tv,mensen.tv,mode.tv,motocrossplanet.nl,muziek.tv,natuur.tv,nederland.tv,nieuws.tv,ondernemen.tv,onrecht.tv,oranje.tv,politiek.tv,reis.tv,serie.tv,spelletjes.tv,sporten.tv,talentenjacht.tv,vaartuig.tv,verkiezing.tv,voertuig.tv,voetbal.tv,weer.tv,woon.tv##[class^="banner"]
 ml5.nl##[class^="fl-row fl-row-"][data-node]:has(.fl-module-uabb-image-carousel)
@@ -1446,7 +1441,7 @@ autoweek.nl##+js(set, isAdBlockActive, false)
 /banner.jpg|$image,domain=hotdatingvlaanderen.be|kinkydatingnederland.nl|privesexgids.nl
 /images/*.gif$image,domain=hotdatingvlaanderen.be|ikneukgraag.nl|leukesexcontactjes.nl|neukplaza.nl|privesexgids.nl|tiener-sexverhalen.nl|vindsexcontact.nl
 /img/banners/*.gif$image,1p,domain=18date.net|oproepjesnederland.nl|sex55.net|zoekertjesbelgie.be
-/wp-content/uploads/*.gif$image,domain=geilverlangen.nl|gratispornofilm.nl|lekkerewebcams.nl|onderdanigeman.nl|outdoor-sex.nl|poldersexverhalen.nl|seksmet.nl|seksreclame.nl|sexmeid.nl|sexmetvrouwen.nl|sproeiendekutjes.nl|thekinkyweb.nl|tiener-sexverhalen.nl|tubelight.nl|wraaksex.nl|zinomteneuken.nl
+/wp-content/uploads/*.gif$image,domain=geilverlangen.nl|lekkerewebcams.nl|onderdanigeman.nl|outdoor-sex.nl|poldersexverhalen.nl|seksmet.nl|seksreclame.nl|sexmeid.nl|sexmetvrouwen.nl|sproeiendekutjes.nl|thekinkyweb.nl|tiener-sexverhalen.nl|tubelight.nl|wraaksex.nl|zinomteneuken.nl
 ||bdsm-vrienden.nl/sb_data/modules/mod_aav/
 ||bdsmgirl.nl/banners/
 ||bdsmgirl.nl^*/banner/

@@ -1,6 +1,6 @@
 ! Title: Block Third-Party Server
 ! Description: Filters for blocking only general third-party servers on Dutch websites
-! Last updated: Fri, 18 Sep 2026 15:55:05 +0000
+! Last updated: Wed, 02 Dec 2026 20:43:42 +0000
 !
 ! 2026-07-03
 ||cryptosplash.care^$3p
@@ -29,7 +29,6 @@
 ||bannersimages.s-bol.com^$3p
 ! 2023-10-13
 ||7mb.nl^$3p
-||pornokartel.nl^$3p
 ! 2023-04-27
 ! https://www.rd.nl/
 ||adverteren.rd.nl^$strict3p
@@ -73,7 +72,6 @@
 ||asp.unitedconsumers.com^$3p
 ||awin.com^$3p
 ||cashpartners.eu^$3p
-||cleafs.nl^$3p
 ||conversive.nl^$3p
 ||daisycon.com^$3p
 ||datingcash.eu^$3p

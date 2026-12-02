@@ -1,6 +1,6 @@
 ! Title: Hide Specific
 ! Description: Filters for hiding elements on specific Dutch websites
-! Last updated: Tue, 24 Nov 2026 06:33:21 +0000
+! Last updated: Wed, 02 Dec 2026 20:43:42 +0000
 !
 ! 2026-11-24
 drimble.nl##.gpt-ad-host
@@ -1082,7 +1082,6 @@ gloednieuw.nl##.vc_raw_html.td_block_wrap.wpb_wrapper
 transfermarkt.nl##.werbung
 mannennieuws.nl##.widget:has(img[src*="banner"])
 rtvideaal.nl##.widget_random_banner_widget
-culturescope.nl##.widget_sp_image:has([onclick^="javascript:window.open("] > img[width][height])
 camping-frankrijk.nl##[class$="container"]:has([id*="HyperLinkBanner"])
 amusement.tv,beurs.tv,cultuur.tv,formule1.tv,gamen.tv,geloof.tv,gezondheid.tv,informatief.tv,jongeren.tv,kennis.tv,kinderen.tv,kook.tv,lachen.tv,mensen.tv,mode.tv,motocrossplanet.nl,muziek.tv,natuur.tv,nederland.tv,nieuws.tv,ondernemen.tv,onrecht.tv,oranje.tv,politiek.tv,reis.tv,serie.tv,spelletjes.tv,sporten.tv,talentenjacht.tv,vaartuig.tv,verkiezing.tv,voertuig.tv,voetbal.tv,weer.tv,woon.tv##[class^="banner"]
 ml5.nl##[class^="fl-row fl-row-"][data-node]:has(.fl-module-uabb-image-carousel)
