@@ -29,7 +29,6 @@
 ||bannersimages.s-bol.com^$3p
 ! 2023-10-13
 ||7mb.nl^$3p
-||pornokartel.nl^$3p
 ! 2023-04-27
 ! https://www.rd.nl/
 ||adverteren.rd.nl^$strict3p
