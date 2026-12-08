@@ -2,6 +2,8 @@
 ! Description: Filters for hiding elements on specific Dutch websites
 ! Last updated: %timestamp%
 !
+! 2026-12-08
+kinderliedjes.info##.banner
 ! 2026-11-24
 drimble.nl##.gpt-ad-host
 drimble.nl##[id^="drimble.nl_web_"]
