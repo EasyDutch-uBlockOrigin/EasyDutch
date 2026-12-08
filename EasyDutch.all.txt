@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Wed, 02 Dec 2026 20:43:42 +0000
+! Last updated: Tue, 08 Dec 2026 05:22:09 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.12.2.1243.patch#easydutch
+! Diff-Path: patches/2026.12.8.322.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -488,6 +488,7 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ##.sixpack__advertisement-tile
 ##.adv-tekst
 ! *** EasyDutch:EasyDutch/Hide_Specific.txt ***
+kinderliedjes.info##.banner
 drimble.nl##.gpt-ad-host
 drimble.nl##[id^="drimble.nl_web_"]
 elfvoetbal.nl###column-right .fake-division

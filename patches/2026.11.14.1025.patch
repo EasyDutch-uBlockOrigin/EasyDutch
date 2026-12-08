@@ -1,10 +1,10 @@
-diff name:easydutch lines:34 checksum:9209d25c10
+diff name:easydutch lines:35 checksum:689f070240
 d2 1
 a2 1
-! Last updated: Wed, 02 Dec 2026 20:43:42 +0000
+! Last updated: Tue, 08 Dec 2026 05:22:09 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.2.1243.patch#easydutch
+! Diff-Path: patches/2026.12.8.322.patch#easydutch
 d77 1
 d100 1
 a135 1
@@ -13,7 +13,8 @@ d283 2
 d299 3
 d397 1
 d456 1
-a498 6
+a498 7
+kinderliedjes.info##.banner
 drimble.nl##.gpt-ad-host
 drimble.nl##[id^="drimble.nl_web_"]
 elfvoetbal.nl###column-right .fake-division
