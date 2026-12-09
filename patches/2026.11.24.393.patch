@@ -1,16 +1,19 @@
-diff name:easydutch lines:16 checksum:689f070240
+diff name:easydutch lines:19 checksum:7f01e6846a
 d2 1
 a2 1
-! Last updated: Tue, 08 Dec 2026 05:22:09 +0000
+! Last updated: Wed, 09 Dec 2026 19:04:52 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.8.322.patch#easydutch
+! Diff-Path: patches/2026.12.9.1144.patch#easydutch
 d77 1
 d100 1
 d393 1
 d452 1
-a494 1
+a494 3
+nieuws.nl##.ad2-position:upward(.raw-html-component)
+nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 kinderliedjes.info##.banner
+d500 1
 d1384 1
 d1449 1
 a1449 1

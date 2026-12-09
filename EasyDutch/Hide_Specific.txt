@@ -1,7 +1,10 @@
 ! Title: Hide Specific
 ! Description: Filters for hiding elements on specific Dutch websites
-! Last updated: Tue, 08 Dec 2026 05:22:09 +0000
+! Last updated: Wed, 09 Dec 2026 19:04:52 +0000
 !
+! 2026-12-09
+nieuws.nl##.ad2-position:upward(.raw-html-component)
+nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 ! 2026-12-08
 kinderliedjes.info##.banner
 ! 2026-11-24
@@ -11,7 +14,6 @@ drimble.nl##[id^="drimble.nl_web_"]
 elfvoetbal.nl###column-right .fake-division
 elfvoetbal.nl###column-right #partners
 ad.cw,antilliaansdagblad.com##.ad-col > [class*="-advertisement"]
-nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 ! 2026-11-14
 mediamarkt.be,mediamarkt.nl##aside[aria-label*="ponsor"]:has(span:has-text(/Gesponsord|Sponsorisé|Sponsored/))
 mediamarkt.be,mediamarkt.nl##[data-test="mms-search-srp-productlist"] li:has(article[data-test="mms-cofr-product-card"] span:has-text(/Gesponsord|Sponsorisé|Sponsored/))

@@ -1,10 +1,10 @@
-diff name:easydutch lines:70 checksum:689f070240
+diff name:easydutch lines:71 checksum:7f01e6846a
 d2 1
 a2 1
-! Last updated: Tue, 08 Dec 2026 05:22:09 +0000
+! Last updated: Wed, 09 Dec 2026 19:04:52 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.8.322.patch#easydutch
+! Diff-Path: patches/2026.12.9.1144.patch#easydutch
 d77 1
 d100 1
 a135 4
@@ -21,14 +21,15 @@ d311 1
 d349 1
 d400 1
 d459 1
-a501 21
+a501 22
+nieuws.nl##.ad2-position:upward(.raw-html-component)
+nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 kinderliedjes.info##.banner
 drimble.nl##.gpt-ad-host
 drimble.nl##[id^="drimble.nl_web_"]
 elfvoetbal.nl###column-right .fake-division
 elfvoetbal.nl###column-right #partners
 ad.cw,antilliaansdagblad.com##.ad-col > [class*="-advertisement"]
-nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 mediamarkt.be,mediamarkt.nl##aside[aria-label*="ponsor"]:has(span:has-text(/Gesponsord|Sponsorisé|Sponsored/))
 mediamarkt.be,mediamarkt.nl##[data-test="mms-search-srp-productlist"] li:has(article[data-test="mms-cofr-product-card"] span:has-text(/Gesponsord|Sponsorisé|Sponsored/))
 mediamarkt.be,mediamarkt.nl##[id*="-adbanner-"]:upward(section)
