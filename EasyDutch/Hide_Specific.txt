@@ -367,7 +367,6 @@ moviemeter.nl##.fcp-player
 moviemeter.nl##.leaderboard-bar
 moviemeter.nl##.rectangle-halfpage
 moviemeter.nl##.small-leaderboard
-musicmeter.nl##.external:has-text(Partners)
 musicmeter.nl##.pgAdWrapper:upward(1)
 ! End Real Times Network
 techradar.com##.dfp-leaderboard-container
