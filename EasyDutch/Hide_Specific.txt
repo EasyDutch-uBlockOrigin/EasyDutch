@@ -372,7 +372,6 @@ musicmeter.nl##.pgAdWrapper:upward(1)
 ! End Real Times Network
 techradar.com##.dfp-leaderboard-container
 techradar.com##.sponsored-post:upward(.listingResult)
-techradar.com##[class$="ad-unit"]
 ! 2026-04-18
 anoniem-surfen.nl##.inside-right-sidebar > aside[id^="custom_html"]
 anoniem-surfen.nl##.footer-widget-1
