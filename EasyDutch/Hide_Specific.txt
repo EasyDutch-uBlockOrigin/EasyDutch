@@ -4,6 +4,7 @@
 !
 ! 2026-12-10
 fotografie.nl##[aria-label^="Advertentie"]
+wradio.be##.advertisers
 ! 2026-12-09
 nieuws.nl##.ad2-position:upward(.raw-html-component)
 nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
@@ -957,7 +958,6 @@ dartsactueel.nl##.elementor-widget-container:has-text(/powered by/i)
 vlaamskijken.nl##div[class^="col"]:has([class^="add"])
 ! 2022-05-27
 radioviainternet.be##.banner-size-leaderbord
-wradio.be##.c-advertiser-logos
 ! 2022-05-23
 infinance.nl##.slickcarousel
 ! 2022-05-09
