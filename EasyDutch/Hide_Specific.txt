@@ -358,8 +358,9 @@ kicxstart.nl##[id^="bannerhome"]
 ! 2026-04-19
 ! Real Times Network
 fcupdate.nl##.betting_partner
+fcupdate.nl##.player-container-hp
 fcupdate.nl##.outstream-ad
-fcupdate.nl##[id^="footballco-video-player"]:upward(1)
+fcupdate.nl##.player-container-article
 gpfans.com##.ads-columns
 gpfans.com###mmediaOutstream
 moviemeter.nl##.small-leaderboard
