@@ -2,6 +2,8 @@
 ! Description: Filters for hiding elements on specific Dutch websites
 ! Last updated: %timestamp%
 !
+! 2026-12-10
+fotografie.nl##[aria-label^="Advertentie"]
 ! 2026-12-09
 nieuws.nl##.ad2-position:upward(.raw-html-component)
 nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
@@ -366,7 +368,6 @@ musicmeter.nl##.pgAdWrapper:upward(1)
 techradar.com##.dfp-leaderboard-container
 techradar.com##.sponsored-post:upward(.listingResult)
 techradar.com##[class$="ad-unit"]
-fotografie.nl##.banner-ad
 ! 2026-04-18
 anoniem-surfen.nl##.inside-right-sidebar > aside[id^="custom_html"]
 anoniem-surfen.nl##.footer-widget-1
