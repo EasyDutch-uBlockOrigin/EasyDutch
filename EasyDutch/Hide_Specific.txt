@@ -17,6 +17,7 @@ fcupdate.nl##.player-container-article
 fcupdate.nl##.frt-shopslider
 gpfans.com##.ads-columns
 gpfans.com###mmediaOutstream
+gpfans.com##.frt-shopslider
 moviemeter.nl##.small-leaderboard
 moviemeter.nl##.leaderboard-bar
 moviemeter.nl##.rectangle-halfpage
