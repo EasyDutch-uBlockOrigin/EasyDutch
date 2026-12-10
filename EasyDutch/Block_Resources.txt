@@ -160,7 +160,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||htforum.nl/Banners/$image
 ||kicxstart.nl/wp-content/uploads/*/*banner$image
 ! 2026-04-19
-||wradio.be/uploads/logos/$image
 ||cdn.prod.website-files.com/*/*banner$image,domain=fotografie.nl
 ! 2026-04-18
 /wp-content/uploads/*.gif$image,domain=anoniem-surfen.nl
