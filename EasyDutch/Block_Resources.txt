@@ -5,6 +5,7 @@
 ! 2026-12-12
 ||broadcastmagazine.nl/wp-content/uploads/*banner$image
 ||broadcastmagazine.nl/wp-content/uploads/*700x150$image
+||storage.pubble.nl/*/adnetwork/$3p,image
 ! 2026-11-21
 ||ad.cw/AdvertisementImages$image,domain=ad.cw|antilliaansdagblad.com
 ! 2026-11-09
