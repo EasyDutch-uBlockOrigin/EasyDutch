@@ -2,6 +2,8 @@
 ! Description: Filters for hiding elements on specific Dutch websites
 ! Last updated: %timestamp%
 !
+! 2026-12-12
+broadcastmagazine.nl##.advertisement
 ! 2026-12-10
 fotografie.nl##[aria-label^="Advertentie"]
 pen.nl##.pen-home-banners
@@ -347,7 +349,6 @@ internetbode.nl##.OUTBRAIN:upward(div[style^="min-height:"])
 tvgids.nl##section[class$="banner"]
 tvgids.nl##.square-item:has( > .banner)
 fd.nl##.fd-message
-broadcastmagazine.nl##.advertisement
 247spice.com##section:has-text(Partners)
 dbsuriname.com##.adcmdr-group
 investmentofficer.nl##.region-banner
