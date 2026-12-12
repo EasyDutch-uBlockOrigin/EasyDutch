@@ -2,6 +2,9 @@
 ! Description: Filters to block specific URLs on Dutch websites
 ! Last updated: %timestamp%
 !
+! 2026-12-12
+||broadcastmagazine.nl/wp-content/uploads/*banner$image
+||broadcastmagazine.nl/wp-content/uploads/*700x150$image
 ! 2026-11-21
 ||ad.cw/AdvertisementImages$image,domain=ad.cw|antilliaansdagblad.com
 ! 2026-11-09
@@ -132,7 +135,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||smartmag.theme-sphere.com/classic/wp-content/uploads/*/ad-block.png$image,domain=hollywoodhuizen.nl
 ! 2026-04-25
 /images/oren/*$image,1p,domain=123inkt.nl|123accu.nl|123led.nl|123-3d.nl|123schoon.nl
-||broadcastmagazine.nl/wp-content/uploads/*/*424_700$image
 ||247spice.com/images/*/uploads/partners/$image
 ||dbsuriname.com/wp-content/uploads/*/*banner$image
 ||welkominzuidhorn.nl/*/banner$image
