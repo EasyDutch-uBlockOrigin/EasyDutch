@@ -1,22 +1,55 @@
-diff name:easydutch lines:22 checksum:7f01e6846a
+diff name:easydutch lines:55 checksum:e1731469d8
 d2 1
 a2 1
-! Last updated: Wed, 09 Dec 2026 19:04:52 +0000
+! Last updated: Sat, 12 Dec 2026 08:37:17 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.9.1144.patch#easydutch
+! Diff-Path: patches/2026.12.12.517.patch#easydutch
 d77 1
 d100 1
+a135 3
+||broadcastmagazine.nl/wp-content/uploads/*banner$image
+||broadcastmagazine.nl/wp-content/uploads/*700x150$image
+||storage.pubble.nl/*/adnetwork/$3p,image
+d241 1
+d267 1
 d393 1
 d452 1
-a494 5
+a494 26
+broadcastmagazine.nl##.advertisement
+fotografie.nl##[aria-label^="Advertentie"]
+pen.nl##.pen-home-banners
+pen.nl##aside #rclm_block:has-text(advert)
+pen.nl##.rclm_row:has-text(advert)
+pen.nl##.widget_sp_image-image-link:not(a[href*="www.pen.nl"]):upward(1)
+wradio.be##.advertisers
+fcupdate.nl##.betting_partner
+fcupdate.nl##.player-container-hp
+fcupdate.nl##.outstream-ad
+fcupdate.nl##.player-container-article
+fcupdate.nl##.frt-shopslider
+gpfans.com##.ads-columns
+gpfans.com###mmediaOutstream
+gpfans.com##.frt-shopslider
+moviemeter.nl##.small-leaderboard
+moviemeter.nl##.leaderboard-bar
+moviemeter.nl##.rectangle-halfpage
+moviemeter.nl##.fcp-player
+moviemeter.nl##.outstream-ad
+musicmeter.nl##.pgAdWrapper:upward(1)
 nieuws.nl##.ad2-position:upward(.raw-html-component)
 nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 kinderliedjes.info##.banner
 drimble.nl##.gpt-ad-host
 drimble.nl##[id^="drimble.nl_web_"]
 d498 1
+d761 1
+d783 12
+d797 2
+d803 2
+d809 4
 d1024 1
+d1269 1
 d1383 1
 d1448 1
 a1448 1

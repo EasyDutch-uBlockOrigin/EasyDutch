@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Wed, 09 Dec 2026 19:04:52 +0000
+! Last updated: Sat, 12 Dec 2026 08:37:17 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.12.9.1144.patch#easydutch
+! Diff-Path: patches/2026.12.12.517.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -131,6 +131,9 @@ _advertentieleaderboardhome.
 ||vpscash.nl^$3p
 ||xpartners.nl^$3p
 ! *** EasyDutch:EasyDutch/Block_Resources.txt ***
+||broadcastmagazine.nl/wp-content/uploads/*banner$image
+||broadcastmagazine.nl/wp-content/uploads/*700x150$image
+||storage.pubble.nl/*/adnetwork/$3p,image
 ||ad.cw/AdvertisementImages$image,domain=ad.cw|antilliaansdagblad.com
 ||online-radio.nl/images/banner$image,1p
 ||rotterdam-nesselande.nl/nieuws/zuidplas/rotterdam/nesselande/*/ezgif-*.gif$image
@@ -236,7 +239,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||persberichten.com/*.gif$image
 ||smartmag.theme-sphere.com/classic/wp-content/uploads/*/ad-block.png$image,domain=hollywoodhuizen.nl
 /images/oren/*$image,1p,domain=123inkt.nl|123accu.nl|123led.nl|123-3d.nl|123schoon.nl
-||broadcastmagazine.nl/wp-content/uploads/*/*424_700$image
 ||247spice.com/images/*/uploads/partners/$image
 ||dbsuriname.com/wp-content/uploads/*/*banner$image
 ||welkominzuidhorn.nl/*/banner$image
@@ -262,7 +264,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||htforum.nl/yabbse/topframe_v3.php
 ||htforum.nl/Banners/$image
 ||kicxstart.nl/wp-content/uploads/*/*banner$image
-||wradio.be/uploads/logos/$image
 ||cdn.prod.website-files.com/*/*banner$image,domain=fotografie.nl
 /wp-content/uploads/*.gif$image,domain=anoniem-surfen.nl
 ||fonkmagazine.com/adds/
@@ -488,6 +489,27 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ##.sixpack__advertisement-tile
 ##.adv-tekst
 ! *** EasyDutch:EasyDutch/Hide_Specific.txt ***
+broadcastmagazine.nl##.advertisement
+fotografie.nl##[aria-label^="Advertentie"]
+pen.nl##.pen-home-banners
+pen.nl##aside #rclm_block:has-text(advert)
+pen.nl##.rclm_row:has-text(advert)
+pen.nl##.widget_sp_image-image-link:not(a[href*="www.pen.nl"]):upward(1)
+wradio.be##.advertisers
+fcupdate.nl##.betting_partner
+fcupdate.nl##.player-container-hp
+fcupdate.nl##.outstream-ad
+fcupdate.nl##.player-container-article
+fcupdate.nl##.frt-shopslider
+gpfans.com##.ads-columns
+gpfans.com###mmediaOutstream
+gpfans.com##.frt-shopslider
+moviemeter.nl##.small-leaderboard
+moviemeter.nl##.leaderboard-bar
+moviemeter.nl##.rectangle-halfpage
+moviemeter.nl##.fcp-player
+moviemeter.nl##.outstream-ad
+musicmeter.nl##.pgAdWrapper:upward(1)
 nieuws.nl##.ad2-position:upward(.raw-html-component)
 nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 kinderliedjes.info##.banner
@@ -758,7 +780,6 @@ internetbode.nl##.OUTBRAIN:upward(div[style^="min-height:"])
 tvgids.nl##section[class$="banner"]
 tvgids.nl##.square-item:has( > .banner)
 fd.nl##.fd-message
-broadcastmagazine.nl##.advertisement
 247spice.com##section:has-text(Partners)
 dbsuriname.com##.adcmdr-group
 investmentofficer.nl##.region-banner
@@ -780,36 +801,16 @@ flexnieuws.nl##.ts-advertisment
 flexnieuws.nl##.widget_ts_ads_widget
 goeie.frl##.wp-caption:has-text(Advert)
 kicxstart.nl##[id^="bannerhome"]
-fcupdate.nl##.betting_partner
-fcupdate.nl##.outstream-ad
-fcupdate.nl##[id^="footballco-video-player"]:upward(1)
-gpfans.com##.ads-columns
-gpfans.com##.taboonews
-moviemeter.nl##.autoaddiv
-moviemeter.nl##.fcp-player
-moviemeter.nl##.leaderboard-bar
-moviemeter.nl##.rectangle-halfpage
-moviemeter.nl##.small-leaderboard
-musicmeter.nl##.external:has-text(Partners)
-musicmeter.nl##.pgAdWrapper:upward(1)
 techradar.com##.dfp-leaderboard-container
 techradar.com##.sponsored-post:upward(.listingResult)
-techradar.com##[class$="ad-unit"]
-fotografie.nl##.banner-ad
 anoniem-surfen.nl##.inside-right-sidebar > aside[id^="custom_html"]
 anoniem-surfen.nl##.footer-widget-1
 fonkmagazine.com###partner-carrousel
 fonkmagazine.com##[id^="fonkmagazine_"]:upward(.centered)
-vlootschouw.nl##[id*="miw_widget"]:has(div[class]:has(a[href*="leverancier"]))
-vlootschouw.nl##[id*="miw_widget"] a[target$="blank"][href]
 vlootschouw.nl##div[id^="media_image"]:has(a > img)
 historiek.net##.ablok:not(:has(.zoekside))
 mariabode.nl##[id^="custom_html"]:has-text(/(reclame|advert)/i)
 mariabode.nl##[id^="media_image"]:has-text(/(reclame|advert)/i)
-pen.nl##.site-branding tr
-pen.nl##aside #rclm_block:has-text(advert)
-pen.nl##.rclm_row:has-text(advert)
-pen.nl##.widget_sp_image-image-link:not(a[href*="www.pen.nl"]):upward(1)
 midvliet.nl##.bannergroup:upward(div[class^="t3-module"])
 midvliet.nl##.bannergroup:upward(div[class^="wrap"])
 motocrossplanet.com##.penci-banner-box
@@ -1265,7 +1266,6 @@ binnenvaartkrant.nl,westerwoldeactueel.nl##.g
 dartsactueel.nl##.elementor-widget-container:has-text(/powered by/i)
 vlaamskijken.nl##div[class^="col"]:has([class^="add"])
 radioviainternet.be##.banner-size-leaderbord
-wradio.be##.c-advertiser-logos
 infinance.nl##.slickcarousel
 welklidwoord.nl###ad-takeover
 cryptoclan.nl##div[data-elementor-type="popup"]

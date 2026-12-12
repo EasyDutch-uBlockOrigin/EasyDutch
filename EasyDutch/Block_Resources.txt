@@ -1,7 +1,11 @@
 ! Title: Block Resources
 ! Description: Filters to block specific URLs on Dutch websites
-! Last updated: Wed, 02 Dec 2026 20:43:42 +0000
+! Last updated: Sat, 12 Dec 2026 08:37:17 +0000
 !
+! 2026-12-12
+||broadcastmagazine.nl/wp-content/uploads/*banner$image
+||broadcastmagazine.nl/wp-content/uploads/*700x150$image
+||storage.pubble.nl/*/adnetwork/$3p,image
 ! 2026-11-21
 ||ad.cw/AdvertisementImages$image,domain=ad.cw|antilliaansdagblad.com
 ! 2026-11-09
@@ -132,7 +136,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||smartmag.theme-sphere.com/classic/wp-content/uploads/*/ad-block.png$image,domain=hollywoodhuizen.nl
 ! 2026-04-25
 /images/oren/*$image,1p,domain=123inkt.nl|123accu.nl|123led.nl|123-3d.nl|123schoon.nl
-||broadcastmagazine.nl/wp-content/uploads/*/*424_700$image
 ||247spice.com/images/*/uploads/partners/$image
 ||dbsuriname.com/wp-content/uploads/*/*banner$image
 ||welkominzuidhorn.nl/*/banner$image
@@ -160,7 +163,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||htforum.nl/Banners/$image
 ||kicxstart.nl/wp-content/uploads/*/*banner$image
 ! 2026-04-19
-||wradio.be/uploads/logos/$image
 ||cdn.prod.website-files.com/*/*banner$image,domain=fotografie.nl
 ! 2026-04-18
 /wp-content/uploads/*.gif$image,domain=anoniem-surfen.nl
