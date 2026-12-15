@@ -1,10 +1,10 @@
-diff name:easydutch lines:73 checksum:e1731469d8
+diff name:easydutch lines:79 checksum:0b17addd07
 d2 1
 a2 1
-! Last updated: Sat, 12 Dec 2026 08:37:17 +0000
+! Last updated: Tue, 15 Dec 2026 06:59:53 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.12.517.patch#easydutch
+! Diff-Path: patches/2026.12.15.419.patch#easydutch
 d77 1
 d100 1
 a135 4
@@ -18,7 +18,12 @@ d283 2
 d299 3
 d397 1
 d456 1
-a498 32
+a498 37
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.item-container-ad-top
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad-box:upward(1)
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##div.banner_online:upward(.widget_text)
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl###ads
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad
 broadcastmagazine.nl##.advertisement
 fotografie.nl##[aria-label^="Advertentie"]
 pen.nl##.pen-home-banners
@@ -65,6 +70,7 @@ d863 2
 d880 1
 d883 1
 d885 1
+d1000 2
 d1030 1
 d1080 1
 d1276 1

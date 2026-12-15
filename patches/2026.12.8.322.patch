@@ -1,17 +1,22 @@
-diff name:easydutch lines:43 checksum:e1731469d8
+diff name:easydutch lines:49 checksum:0b17addd07
 d2 1
 a2 1
-! Last updated: Sat, 12 Dec 2026 08:37:17 +0000
+! Last updated: Tue, 15 Dec 2026 06:59:53 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.12.517.patch#easydutch
+! Diff-Path: patches/2026.12.15.419.patch#easydutch
 a133 3
 ||broadcastmagazine.nl/wp-content/uploads/*banner$image
 ||broadcastmagazine.nl/wp-content/uploads/*700x150$image
 ||storage.pubble.nl/*/adnetwork/$3p,image
 d239 1
 d265 1
-a490 23
+a490 28
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.item-container-ad-top
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad-box:upward(1)
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##div.banner_online:upward(.widget_text)
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl###ads
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad
 broadcastmagazine.nl##.advertisement
 fotografie.nl##[aria-label^="Advertentie"]
 pen.nl##.pen-home-banners
@@ -41,4 +46,5 @@ d782 12
 d796 2
 d802 2
 d808 4
+d993 2
 d1267 1
