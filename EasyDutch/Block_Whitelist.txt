@@ -3,7 +3,7 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-18
-@@||storage.pubble.nl/*/adnetwork/*_full$image,domain=contactzutphen.nl
+@@||storage.pubble.nl/*/adnetwork/*_full.jpg$image,domain=aaltenvooruit.nl|de-band.nl|achterhoeknieuwswinterswijk.nl|doetinchemsvizier.nl|geldersepost.nl|montferlandjournaal.nl|contactnoord.nl|contactmidden.nl|contactzuid.nl|achterhoeknieuwsborculoruurlo.nl|achterhoeknieuwseibergenneede.nl|contactzutphen.nl|berkelbode.nl|elna.nl|groenlosegids.nl
 ! 2026-04-05
 @@||antilliaansdagblad.com^$ghide
 ! 2026-02-14
