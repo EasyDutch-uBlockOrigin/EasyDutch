@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Tue, 15 Dec 2026 06:59:53 +0000
+! Last updated: Fri, 18 Dec 2026 07:01:13 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.12.15.419.patch#easydutch
+! Diff-Path: patches/2026.12.18.421.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -467,6 +467,7 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ||wereldstopcontacten.nl/wp-content/uploads/*/image-aff-*.jpg$image
 ||xingo.nl/bannermanagement/
 ! *** EasyDutch:EasyDutch/Block_Whitelist.txt ***
+@@||storage.pubble.nl/*/adnetwork/*_full$image,domain=contactzutphen.nl
 @@||antilliaansdagblad.com^$ghide
 @@||ad.cw^$ghide
 @@||cijfers.spikker.nl/js/plausible.js$script,domain=visserijnieuws.nl

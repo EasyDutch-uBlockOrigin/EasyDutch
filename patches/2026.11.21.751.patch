@@ -1,10 +1,10 @@
-diff name:easydutch lines:61 checksum:0b17addd07
+diff name:easydutch lines:63 checksum:8903fe7cbb
 d2 1
 a2 1
-! Last updated: Tue, 15 Dec 2026 06:59:53 +0000
+! Last updated: Fri, 18 Dec 2026 07:01:13 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.15.419.patch#easydutch
+! Diff-Path: patches/2026.12.18.421.patch#easydutch
 d77 1
 d100 1
 a135 3
@@ -15,6 +15,8 @@ d241 1
 d267 1
 d393 1
 d452 1
+a472 1
+@@||storage.pubble.nl/*/adnetwork/*_full$image,domain=contactzutphen.nl
 a494 31
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.item-container-ad-top
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad-box:upward(1)
