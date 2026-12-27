@@ -806,7 +806,6 @@ telefoonboek.nl###tbresult-top
 techpulse.be##.magazine-sidebar-block
 techpulse.be##.wpb_wrapper:has( > div[class^="g"]):upward(section[class$="wpb_row height_small"]):not(:nth-of-type(1))
 mannenzaken.nl##[class*="r89-"]:upward(.raw-html-component)
-hagelandactueel.be,leuvenactueel.be##div[onclick="hideAdPopup()"]:upward(.component__pubble-banner)
 tpo.nl##div[id^="r89-"]
 topgear.nl##.Pnvp__ad
 rtl.nl##div[data-adslot-variant]
