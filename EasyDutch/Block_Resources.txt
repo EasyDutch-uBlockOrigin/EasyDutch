@@ -3,6 +3,20 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-28
+||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
+||strijen.info/wp-content/uploads/*/advertentie$image
+||strijen.info/wp-content/uploads/*/banner$image
+||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
+||hoekschnieuws.nl/wp-content/banners/$image
+||hoekschnieuws.nl/wp-content/uploads/*/banner$image
+||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
+||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
+||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
+||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
+||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
+||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
 /i/banners/*$image,domain=nederland.fm|radio.be|radio.nl
 ||voetbalrotterdam.nl/wp-content/themes/*/assets/img/banners/*$image
 ! 2026-12-12
@@ -95,19 +109,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||genemuidenactueel.nl/app/uploads/*/*banner$image
 ||genemuidenactueel.nl/app/uploads/*/*.gif$image
 ||genemuidenactueel.nl/app/uploads/2025/02/mulder-jumbo-def.jpg$image
-||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
-||strijen.info/wp-content/uploads/*/advertentie$image
-||strijen.info/wp-content/uploads/*/banner$image
-||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
-||hoekschnieuws.nl/wp-content/uploads/*/banner$image
-||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
-||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
-||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
-||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
-||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
-||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
-||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
-||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
 ||omroepalmere.nl/wp-content/uploads/*/advertentie$image
 ||omroepalmere.nl/wp-content/uploads/*/*banner$image
 ||omroepalmere.nl/wp-content/uploads/*.gif$image
