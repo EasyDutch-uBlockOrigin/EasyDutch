@@ -3,6 +3,7 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-28
+nieuwsfiets.nu##.wpb_raw_code:has([aria-label^="Advert"]) + .w-separator
 voetbalrotterdam.nl##.home-banner-scroller
 ! 2026-12-27
 ! Pijper Media
@@ -348,7 +349,6 @@ beveiligingnieuws.nl##.sr-premium-partners
 nederland.fm,radio.be,radio.nl##body> div[id^="takeover"]
 radio.be,radio.nl###bannerbg
 radio.be,radio.nl###leaderboardbg
-nieuwsfiets.nu##.wpb_raw_code:has(.a2t-link) + .w-separator
 fruitteeltonline.nl##[class^="slideshow"]:upward(1)
 fruitteeltonline.nl##body > div#gallery:has(> a[onclick*="Uitgaande Links"])
 ! 2026-04-28
