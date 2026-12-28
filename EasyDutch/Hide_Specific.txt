@@ -3,6 +3,7 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-28
+orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
 ecommercenews.nl##.ldrtop
 ecommercenews.nl##.sidebar > .widget:has(.square-banners)
 ecommercenews.nl##[class$="_ad"]
@@ -321,8 +322,6 @@ diecourant.co.za##.cm-secondary
 ! 2026-05-19
 luisterradio.fm##div.max-w-full:has-text(Adv)
 ! 2026-05-14
-orgelnieuws.nl##.mh-widget:has(.g)
-orgelnieuws.nl##.g
 jmonline.nl##.content_blok_reclame
 juf-milou.nl##.adverteerdersblok
 juf-milou.nl##div[id^="content"]:not(:has(a[href^="index.php?"])):not(:has-text(/\b/i))
