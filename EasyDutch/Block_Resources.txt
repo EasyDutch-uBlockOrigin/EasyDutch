@@ -108,7 +108,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
 ||genemuidenactueel.nl/app/uploads/*/*banner$image
 ||genemuidenactueel.nl/app/uploads/*/*.gif$image
-||genemuidenactueel.nl/app/uploads/2025/02/mulder-jumbo-def.jpg$image
 ||omroepalmere.nl/wp-content/uploads/*/advertentie$image
 ||omroepalmere.nl/wp-content/uploads/*/*banner$image
 ||omroepalmere.nl/wp-content/uploads/*.gif$image
