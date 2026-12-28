@@ -1,23 +1,79 @@
-diff name:easydutch lines:60 checksum:ede69b9901
+diff name:easydutch lines:127 checksum:8454e1b089
 d2 1
 a2 1
-! Last updated: Fri, 18 Dec 2026 07:08:48 +0000
+! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.18.428.patch#easydutch
+! Diff-Path: patches/2026.12.28.648.patch#easydutch
 d77 1
 d100 1
-a135 3
+a135 25
+||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
+||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
+||wijkkrantzuid.nl/wp-content/uploads/*.gif$image
+||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
+||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
+||strijen.info/wp-content/uploads/*/advertentie$image
+||strijen.info/wp-content/uploads/*/banner$image
+||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
+||hoekschnieuws.nl/wp-content/banners/$image
+||hoekschnieuws.nl/wp-content/uploads/*/banner$image
+||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
+||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
+||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
+||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
+||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
+||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
+/i/banners/*$image,domain=nederland.fm|radio.be|radio.nl
+||voetbalrotterdam.nl/wp-content/themes/*/assets/img/banners/*$image
 ||broadcastmagazine.nl/wp-content/uploads/*banner$image
 ||broadcastmagazine.nl/wp-content/uploads/*700x150$image
 ||storage.pubble.nl/*/adnetwork/$3p,image
+d185 4
+d190 1
+d196 3
+d201 14
+d218 1
+d223 1
+a223 1
+||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_*.gif$image
+d232 3
+d237 1
 d241 1
 d267 1
 d393 1
 d452 1
 a472 1
 @@||storage.pubble.nl/*/adnetwork/*_full.jpg$image,domain=aaltenvooruit.nl|de-band.nl|achterhoeknieuwswinterswijk.nl|doetinchemsvizier.nl|geldersepost.nl|montferlandjournaal.nl|contactnoord.nl|contactmidden.nl|contactzuid.nl|achterhoeknieuwsborculoruurlo.nl|achterhoeknieuwseibergenneede.nl|contactzutphen.nl|berkelbode.nl|elna.nl|groenlosegids.nl
-a494 29
+a494 53
+deoudrotterdammer.nl##[id^="netta-"]
+wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
+orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
+ecommercenews.nl##.ldrtop
+ecommercenews.nl##.sidebar > .widget:has(.square-banners)
+ecommercenews.nl##[class$="_ad"]
+hoekschnieuws.nl,strijen.info##body > center:has(img)
+hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
+strijen.info##.g
+hoekschnieuws.nl##.rb-section:has(div[style="box-sizing:border-box; width:100%; border:none; padding:0; margin:0;"])
+hoekschnieuws.nl,strijen.info##.rbct > a > img
+nederland.fm,radio.be,radio.nl##body > div[id^="takeover"]
+nederland.fm,radio.be,radio.nl###xbt
+nederland.fm,radio.be,radio.nl###leaderboardbg
+nieuwsfiets.nu##.wpb_raw_code:has([aria-label^="Advert"]) + .w-separator
+voetbalrotterdam.nl##.home-banner-scroller
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##body > div:has(> div[data-aa-adunit])
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##center:has(> div[data-aa-adunit])
+autobahn.eu,elegance.nl,gezondnu.nl,happyinshape.nl,wielerrevue.nl,panorama.nl,playboy.nl,nouveau.nl,upcoming.nl###SHOWHEROES_VIDEO_PLAYER_TARGET:upward(.showheroes-unit)
+tipsenweetjes.nl##.advertisement-component
+tipsenweetjes.nl##article hr.advertisement-line
+tipsenweetjes.nl##article hr.advertisement-line ~ .advertising-label
+tipsenweetjes.nl##.sticky-footer-ad-box
+tipsenweetjes.nl##div[data-aa-adunit]
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.item-container-ad-top
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad-box:upward(1)
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##div.banner_online:upward(.widget_text)
@@ -48,14 +104,25 @@ nieuws.nl##.ad2-position:upward(.raw-html-component)
 nieuws.nl##[id^="div-gpt-ad-nieuwsnl"]:upward(.raw-html-component)
 kinderliedjes.info##.banner
 d500 1
+d708 9
+d723 4
+d742 5
+d749 1
+d753 5
 d763 1
 d785 12
 d799 2
 d805 2
 d811 4
+d873 1
 d996 2
+d1160 1
+d1230 1
 d1270 1
 d1384 1
+a1408 2
+koorenstem.be#@#.ad-wrapper
+koorenstem.be#@#.ad__sidebar
 d1449 1
 a1449 1
 /wp-content/uploads/*.gif$image,domain=geilverlangen.nl|lekkerewebcams.nl|onderdanigeman.nl|outdoor-sex.nl|poldersexverhalen.nl|seksmet.nl|seksreclame.nl|sexmeid.nl|sexmetvrouwen.nl|sproeiendekutjes.nl|thekinkyweb.nl|tiener-sexverhalen.nl|tubelight.nl|wraaksex.nl|zinomteneuken.nl

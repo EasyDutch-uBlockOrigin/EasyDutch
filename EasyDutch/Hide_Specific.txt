@@ -1,7 +1,36 @@
 ! Title: Hide Specific
 ! Description: Filters for hiding elements on specific Dutch websites
-! Last updated: Tue, 15 Dec 2026 06:59:53 +0000
+! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
 !
+! 2026-12-29
+deoudrotterdammer.nl##[id^="netta-"]
+wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
+! 2026-12-28
+orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
+ecommercenews.nl##.ldrtop
+ecommercenews.nl##.sidebar > .widget:has(.square-banners)
+ecommercenews.nl##[class$="_ad"]
+hoekschnieuws.nl,strijen.info##body > center:has(img)
+hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
+strijen.info##.g
+hoekschnieuws.nl##.rb-section:has(div[style="box-sizing:border-box; width:100%; border:none; padding:0; margin:0;"])
+hoekschnieuws.nl,strijen.info##.rbct > a > img
+nederland.fm,radio.be,radio.nl##body > div[id^="takeover"]
+nederland.fm,radio.be,radio.nl###xbt
+nederland.fm,radio.be,radio.nl###leaderboardbg
+nieuwsfiets.nu##.wpb_raw_code:has([aria-label^="Advert"]) + .w-separator
+voetbalrotterdam.nl##.home-banner-scroller
+! 2026-12-27
+! Pijper Media
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##body > div:has(> div[data-aa-adunit])
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##center:has(> div[data-aa-adunit])
+autobahn.eu,elegance.nl,gezondnu.nl,happyinshape.nl,wielerrevue.nl,panorama.nl,playboy.nl,nouveau.nl,upcoming.nl###SHOWHEROES_VIDEO_PLAYER_TARGET:upward(.showheroes-unit)
+tipsenweetjes.nl##.advertisement-component
+tipsenweetjes.nl##article hr.advertisement-line
+tipsenweetjes.nl##article hr.advertisement-line ~ .advertising-label
+tipsenweetjes.nl##.sticky-footer-ad-box
+tipsenweetjes.nl##div[data-aa-adunit]
+! End Pijper Media
 ! 2026-12-15
 ! Mundaro
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.item-container-ad-top
@@ -296,25 +325,12 @@ diecourant.co.za##.cm-secondary
 ! 2026-05-19
 luisterradio.fm##div.max-w-full:has-text(Adv)
 ! 2026-05-14
-orgelnieuws.nl##.mh-widget:has(.g)
-orgelnieuws.nl##.g
-grootnieuwsradio.nl##[class^="Ads-module-"]:nth-of-type(1):upward(section):not(:has(article))
-ecommercenews.nl##.ldrtop
-ecommercenews.nl##.sidebar > .widget-image-content-button:not(:has(a[href*="ecommercenews.nl"]))
-ecommercenews.nl##.widget-partners:has([data-track-click*="banner_ad"])
-ecommercenews.nl##[class$="_ad"]
-dknieuws.nl##.elementor-widget-container:has([id^="dknie-"])
-dknieuws.nl##.dknie-widget
 jmonline.nl##.content_blok_reclame
 juf-milou.nl##.adverteerdersblok
 juf-milou.nl##div[id^="content"]:not(:has(a[href^="index.php?"])):not(:has-text(/\b/i))
 oisterwijknieuws.nl##.vc_widget_sidebar .widget:has(img)
 oisterwijknieuws.nl##.tdi_42.vc_row.td-pb-row
 genemuidenactueel.nl##.ads
-hoekschnieuws.nl,strijen.info##body > center:has(img)
-hoekschnieuws.nl,strijen.info##.g
-hoekschnieuws.nl,strijen.info##.rbct > a > img
-hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
 ! 2026-05-08
 welingelichtekringen.nl###end_of_article:upward(.raw-html-component)
 welingelichtekringen.nl##[id^="div-gpt-ad"]:upward(.raw-html-component)
@@ -332,25 +348,12 @@ nieuwsuitberkelland.nl##.elementor-widget-container:has([class*="-advert"])
 nl-nieuwsonline.nl##[id^="custom_html"]:has(img[src*="a.impactradius-go.com"])
 beveiligingnieuws.nl##.sr-partners:upward(div:has(h2))
 beveiligingnieuws.nl##.sr-premium-partners
-nederland.fm,radio.be,radio.nl##body> div[id^="takeover"]
-radio.be,radio.nl###bannerbg
-radio.be,radio.nl###leaderboardbg
-nieuwsfiets.nu##.wpb_raw_code:has(.a2t-link) + .w-separator
-aruba.nu,bonaire.nu,curacao.nu##div.component__pubble-banner
 fruitteeltonline.nl##[class^="slideshow"]:upward(1)
 fruitteeltonline.nl##body > div#gallery:has(> a[onclick*="Uitgaande Links"])
 ! 2026-04-28
-voetbalrotterdam.nl##.lshowcase-logos
 groningsnieuws.nl###posts .in-feed
 hollywoodhuizen.nl##.adsbygoogle:upward(div:not([id]))
 hollywoodhuizen.nl##[id^="taboola"]:upward(div:not([id]))
-! Pijper Media
-autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##body > div:has(> div[data-aa-adunit])
-autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##center:has(> div[data-aa-adunit])
-dingenvoorvrouwen.nl###WB_VIDEO_PLAYER_TARGET:upward(div)
-autobahn.eu,elegance.nl,gezondnu.nl,happyinshape.nl,wielerrevue.nl,panorama.nl,playboy.nl,nouveau.nl,upcoming.nl###SHOWHEROES_VIDEO_PLAYER_TARGET:upward(.showheroes-unit)
-tipsenweetjes.nl##[data-aa-adunit]:upward(.widget)
-! End Pijper Media
 ! 2026-04-25
 mandelnieuws.be##[class*="blocksponsors-block"]
 internetbode.nl##.OUTBRAIN:upward(div[style^="min-height:"])
@@ -471,7 +474,6 @@ zeelandnet.nl##.as__bottom-banner
 ! 2026-04-05
 sportuitslagen.org##.advert
 folderz.nl##[class^="add_"]:has(> .advert)
-deoudrotterdammer.nl##[id^="netta-"]
 ! Digitaal Dagblad B.V.
 albrandswaardsdagblad.nl,barendrechtsdagblad.nl,dagblad010.nl,dagblad070.nl,goudsdagblad.nl,ridderkerksdagblad.nl,rijswijksdagblad.nl,voorburgsdagblad.nl,zoetermeersdagblad.nl##.advrow
 albrandswaardsdagblad.nl,barendrechtsdagblad.nl,dagblad010.nl,dagblad070.nl,goudsdagblad.nl,ridderkerksdagblad.nl,rijswijksdagblad.nl,voorburgsdagblad.nl,zoetermeersdagblad.nl##.ddbad_wrapper
@@ -807,7 +809,6 @@ telefoonboek.nl###tbresult-top
 techpulse.be##.magazine-sidebar-block
 techpulse.be##.wpb_wrapper:has( > div[class^="g"]):upward(section[class$="wpb_row height_small"]):not(:nth-of-type(1))
 mannenzaken.nl##[class*="r89-"]:upward(.raw-html-component)
-hagelandactueel.be,leuvenactueel.be##div[onclick="hideAdPopup()"]:upward(.component__pubble-banner)
 tpo.nl##div[id^="r89-"]
 topgear.nl##.Pnvp__ad
 rtl.nl##div[data-adslot-variant]
@@ -911,8 +912,6 @@ webcam-harlingen.nl,webcam-maastricht.nl##.carousel
 webcam-aalsmeer.nl,webcam-airport.nl,webcam-binnenvaart.nl,webcam-blokzijl.nl,webcam-brandaris.nl,webcam-delfzijl.nl,webcam-denhelder.nl,webcam-denoever.nl,webcam-dokkum.nl,webcam-dordrecht.nl,webcam-enkhuizen.nl,webcam-friesemeren.nl,webcam-grou.nl,webcam-havenijmuiden.nl,webcam-hindeloopen.nl,webcam-hoekvanholland.nl,webcam-kampen.nl,webcam-lauwersoog.nl,webcam-leeuwarden.nl,webcam-lelystad.nl,webcam-maassluis.nl,webcam-marken.nl,webcam-monnickendam.nl,webcam-rotterdam.nl,webcam-sneek.nl,webcam-terneuzen.nl,webcam-vlaardingen.nl,webcam-volendam.nl,webcam-workum.nl,webcam-zaanzicht.nl,webcam-zoutkamp.nl,webcam-zwartsluis.nl,webcams-ameland.nl,webcams-scheveningen.nl,webcams-texel.nl,webcams-vlissingen.nl,webcamschiermonnikoog.nl,webcamvlieland.nl##.flexslider
 ! 2022-12-30
 wordfeudwoorden.nl##.mobblue
-! 2022-12-09
-wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
 ! 2022-10-04
 encyclo.nl##.right[style]
 encyclo.nl,mijnwoordenboek.nl,woorden.org##[id$="-336x280"]

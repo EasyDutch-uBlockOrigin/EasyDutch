@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Fri, 18 Dec 2026 07:08:48 +0000
+! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.12.18.428.patch#easydutch
+! Diff-Path: patches/2026.12.28.648.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -131,6 +131,28 @@ _advertentieleaderboardhome.
 ||vpscash.nl^$3p
 ||xpartners.nl^$3p
 ! *** EasyDutch:EasyDutch/Block_Resources.txt ***
+||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
+||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
+||wijkkrantzuid.nl/wp-content/uploads/*.gif$image
+||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
+||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
+||strijen.info/wp-content/uploads/*/advertentie$image
+||strijen.info/wp-content/uploads/*/banner$image
+||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
+||hoekschnieuws.nl/wp-content/banners/$image
+||hoekschnieuws.nl/wp-content/uploads/*/banner$image
+||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
+||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
+||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
+||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
+||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
+||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
+/i/banners/*$image,domain=nederland.fm|radio.be|radio.nl
+||voetbalrotterdam.nl/wp-content/themes/*/assets/img/banners/*$image
 ||broadcastmagazine.nl/wp-content/uploads/*banner$image
 ||broadcastmagazine.nl/wp-content/uploads/*700x150$image
 ||storage.pubble.nl/*/adnetwork/$3p,image
@@ -183,45 +205,22 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||diecourant.co.za/wp-content/uploads/*/*Ads$image
 ||diecourant.co.za/wp-content/uploads/*/*advert$image
 ||fokstatic.nl/fp/global/*adshield.js$domain=fok.nl
-||wp.com/www.orgelnieuws.nl/wp-content/uploads/*banner$image,domain=orgelnieuws.nl
-||dknieuws.nl/wp-content/uploads/*/*_dknieuws*.jpg$image
-||dknieuws.nl/wp-content/uploads/*/*banner$image
-||dknieuws.nl/wp-content/uploads/*/*.gif$image
 ||oisterwijknieuws.nl/wp-content/uploads/*/*-140.$image
-||oisterwijknieuws.nl/wp-content/uploads/*/adverteer-hier$image
 ||oisterwijknieuws.nl/wp-content/uploads/2026/04/vlinder.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/03/engelen.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/03/eventgoodz.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/01/boogaers.jpg
 ||rtvlansingerland.nl/wp-content/uploads/*/*reclame$image
-||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
-||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
-||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
 ||genemuidenactueel.nl/app/uploads/*/*banner$image
 ||genemuidenactueel.nl/app/uploads/*/*.gif$image
-||genemuidenactueel.nl/app/uploads/2025/02/mulder-jumbo-def.jpg$image
-||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
-||strijen.info/wp-content/uploads/*/advertentie$image
-||strijen.info/wp-content/uploads/*/banner$image
-||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
-||hoekschnieuws.nl/wp-content/uploads/*/banner$image
-||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
-||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
-||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
-||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
-||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
-||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
-||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
-||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
 ||omroepalmere.nl/wp-content/uploads/*/advertentie$image
 ||omroepalmere.nl/wp-content/uploads/*/*banner$image
 ||omroepalmere.nl/wp-content/uploads/*.gif$image
-||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
 ||accountancyvanmorgen.nl/wp-content/uploads/sites/*/*-week-$image
 /wp-content/uploads/*/*.gif$domain=minimumloon.nl
 ||dewestkrant.nl/wp-content/uploads/*/*Banner$image
 ||dewestkrant.nl/wp-content/uploads/*/*.gif$image
-||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_$image
+||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_*.gif$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/*/WhatsApp-Image$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/2023/07/*.gif$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/2023/07/Martin-Koopman-Eibergen.png$image
@@ -230,12 +229,8 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||static.fd.nl/assets/fdmg-ads/
 ||beveiligingnieuws.nl/wp-content/uploads/*/*.gif$image
 ||beveiligingnieuws.nl/wp-content/uploads/*/*banner$image
-||nederland.fm/i/banners/
-||radio.be/i/banners/
-||radio.nl/i/banners/
 ||floranews.com/img/banner/$image
 ||fruitteeltonline.nl/images/slideshows/*.gif$image
-||voetbalindebollenstreek.nl/wp-content/uploads/*/banner$image
 ||persberichten.com/*.gif$image
 ||smartmag.theme-sphere.com/classic/wp-content/uploads/*/ad-block.png$image,domain=hollywoodhuizen.nl
 /images/oren/*$image,1p,domain=123inkt.nl|123accu.nl|123led.nl|123-3d.nl|123schoon.nl
@@ -490,6 +485,30 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ##.sixpack__advertisement-tile
 ##.adv-tekst
 ! *** EasyDutch:EasyDutch/Hide_Specific.txt ***
+deoudrotterdammer.nl##[id^="netta-"]
+wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
+orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
+ecommercenews.nl##.ldrtop
+ecommercenews.nl##.sidebar > .widget:has(.square-banners)
+ecommercenews.nl##[class$="_ad"]
+hoekschnieuws.nl,strijen.info##body > center:has(img)
+hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
+strijen.info##.g
+hoekschnieuws.nl##.rb-section:has(div[style="box-sizing:border-box; width:100%; border:none; padding:0; margin:0;"])
+hoekschnieuws.nl,strijen.info##.rbct > a > img
+nederland.fm,radio.be,radio.nl##body > div[id^="takeover"]
+nederland.fm,radio.be,radio.nl###xbt
+nederland.fm,radio.be,radio.nl###leaderboardbg
+nieuwsfiets.nu##.wpb_raw_code:has([aria-label^="Advert"]) + .w-separator
+voetbalrotterdam.nl##.home-banner-scroller
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##body > div:has(> div[data-aa-adunit])
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##center:has(> div[data-aa-adunit])
+autobahn.eu,elegance.nl,gezondnu.nl,happyinshape.nl,wielerrevue.nl,panorama.nl,playboy.nl,nouveau.nl,upcoming.nl###SHOWHEROES_VIDEO_PLAYER_TARGET:upward(.showheroes-unit)
+tipsenweetjes.nl##.advertisement-component
+tipsenweetjes.nl##article hr.advertisement-line
+tipsenweetjes.nl##article hr.advertisement-line ~ .advertising-label
+tipsenweetjes.nl##.sticky-footer-ad-box
+tipsenweetjes.nl##div[data-aa-adunit]
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.item-container-ad-top
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad-box:upward(1)
 112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##div.banner_online:upward(.widget_text)
@@ -731,25 +750,12 @@ zeilwereld.nl##.a2t-link:upward(.fl-row):has-text(/advert/i):not(:has(article))
 diecourant.co.za##.n2-section-smartslider
 diecourant.co.za##.cm-secondary
 luisterradio.fm##div.max-w-full:has-text(Adv)
-orgelnieuws.nl##.mh-widget:has(.g)
-orgelnieuws.nl##.g
-grootnieuwsradio.nl##[class^="Ads-module-"]:nth-of-type(1):upward(section):not(:has(article))
-ecommercenews.nl##.ldrtop
-ecommercenews.nl##.sidebar > .widget-image-content-button:not(:has(a[href*="ecommercenews.nl"]))
-ecommercenews.nl##.widget-partners:has([data-track-click*="banner_ad"])
-ecommercenews.nl##[class$="_ad"]
-dknieuws.nl##.elementor-widget-container:has([id^="dknie-"])
-dknieuws.nl##.dknie-widget
 jmonline.nl##.content_blok_reclame
 juf-milou.nl##.adverteerdersblok
 juf-milou.nl##div[id^="content"]:not(:has(a[href^="index.php?"])):not(:has-text(/\b/i))
 oisterwijknieuws.nl##.vc_widget_sidebar .widget:has(img)
 oisterwijknieuws.nl##.tdi_42.vc_row.td-pb-row
 genemuidenactueel.nl##.ads
-hoekschnieuws.nl,strijen.info##body > center:has(img)
-hoekschnieuws.nl,strijen.info##.g
-hoekschnieuws.nl,strijen.info##.rbct > a > img
-hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
 welingelichtekringen.nl###end_of_article:upward(.raw-html-component)
 welingelichtekringen.nl##[id^="div-gpt-ad"]:upward(.raw-html-component)
 hardware.info##div[class^="bnr-"]
@@ -765,22 +771,11 @@ nieuwsuitberkelland.nl##.elementor-widget-container:has([class*="-advert"])
 nl-nieuwsonline.nl##[id^="custom_html"]:has(img[src*="a.impactradius-go.com"])
 beveiligingnieuws.nl##.sr-partners:upward(div:has(h2))
 beveiligingnieuws.nl##.sr-premium-partners
-nederland.fm,radio.be,radio.nl##body> div[id^="takeover"]
-radio.be,radio.nl###bannerbg
-radio.be,radio.nl###leaderboardbg
-nieuwsfiets.nu##.wpb_raw_code:has(.a2t-link) + .w-separator
-aruba.nu,bonaire.nu,curacao.nu##div.component__pubble-banner
 fruitteeltonline.nl##[class^="slideshow"]:upward(1)
 fruitteeltonline.nl##body > div#gallery:has(> a[onclick*="Uitgaande Links"])
-voetbalrotterdam.nl##.lshowcase-logos
 groningsnieuws.nl###posts .in-feed
 hollywoodhuizen.nl##.adsbygoogle:upward(div:not([id]))
 hollywoodhuizen.nl##[id^="taboola"]:upward(div:not([id]))
-autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##body > div:has(> div[data-aa-adunit])
-autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##center:has(> div[data-aa-adunit])
-dingenvoorvrouwen.nl###WB_VIDEO_PLAYER_TARGET:upward(div)
-autobahn.eu,elegance.nl,gezondnu.nl,happyinshape.nl,wielerrevue.nl,panorama.nl,playboy.nl,nouveau.nl,upcoming.nl###SHOWHEROES_VIDEO_PLAYER_TARGET:upward(.showheroes-unit)
-tipsenweetjes.nl##[data-aa-adunit]:upward(.widget)
 mandelnieuws.be##[class*="blocksponsors-block"]
 internetbode.nl##.OUTBRAIN:upward(div[style^="min-height:"])
 tvgids.nl##section[class$="banner"]
@@ -875,7 +870,6 @@ zeelandnet.nl##.as__topbanner
 zeelandnet.nl##.as__bottom-banner
 sportuitslagen.org##.advert
 folderz.nl##[class^="add_"]:has(> .advert)
-deoudrotterdammer.nl##[id^="netta-"]
 albrandswaardsdagblad.nl,barendrechtsdagblad.nl,dagblad010.nl,dagblad070.nl,goudsdagblad.nl,ridderkerksdagblad.nl,rijswijksdagblad.nl,voorburgsdagblad.nl,zoetermeersdagblad.nl##.advrow
 albrandswaardsdagblad.nl,barendrechtsdagblad.nl,dagblad010.nl,dagblad070.nl,goudsdagblad.nl,ridderkerksdagblad.nl,rijswijksdagblad.nl,voorburgsdagblad.nl,zoetermeersdagblad.nl##.ddbad_wrapper
 afkortingen.nu##.banner
@@ -1160,7 +1154,6 @@ telefoonboek.nl###tbresult-top
 techpulse.be##.magazine-sidebar-block
 techpulse.be##.wpb_wrapper:has( > div[class^="g"]):upward(section[class$="wpb_row height_small"]):not(:nth-of-type(1))
 mannenzaken.nl##[class*="r89-"]:upward(.raw-html-component)
-hagelandactueel.be,leuvenactueel.be##div[onclick="hideAdPopup()"]:upward(.component__pubble-banner)
 tpo.nl##div[id^="r89-"]
 topgear.nl##.Pnvp__ad
 rtl.nl##div[data-adslot-variant]
@@ -1230,7 +1223,6 @@ wieringernieuws.nl###navleft > center:has-text(advert)
 webcam-harlingen.nl,webcam-maastricht.nl##.carousel
 webcam-aalsmeer.nl,webcam-airport.nl,webcam-binnenvaart.nl,webcam-blokzijl.nl,webcam-brandaris.nl,webcam-delfzijl.nl,webcam-denhelder.nl,webcam-denoever.nl,webcam-dokkum.nl,webcam-dordrecht.nl,webcam-enkhuizen.nl,webcam-friesemeren.nl,webcam-grou.nl,webcam-havenijmuiden.nl,webcam-hindeloopen.nl,webcam-hoekvanholland.nl,webcam-kampen.nl,webcam-lauwersoog.nl,webcam-leeuwarden.nl,webcam-lelystad.nl,webcam-maassluis.nl,webcam-marken.nl,webcam-monnickendam.nl,webcam-rotterdam.nl,webcam-sneek.nl,webcam-terneuzen.nl,webcam-vlaardingen.nl,webcam-volendam.nl,webcam-workum.nl,webcam-zaanzicht.nl,webcam-zoutkamp.nl,webcam-zwartsluis.nl,webcams-ameland.nl,webcams-scheveningen.nl,webcams-texel.nl,webcams-vlissingen.nl,webcamschiermonnikoog.nl,webcamvlieland.nl##.flexslider
 wordfeudwoorden.nl##.mobblue
-wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
 encyclo.nl##.right[style]
 encyclo.nl,mijnwoordenboek.nl,woorden.org##[id$="-336x280"]
 mijnwoordenboek.nl##div[style] [id*="728x90"]:upward(1)
@@ -1407,6 +1399,8 @@ prewarcar.nl##img[width="160"][height="92"]
 radio182.nl##section.elementor-element:has(h3:has-text(MOGELIJK GEMAAKT DOOR))
 ! *** EasyDutch:EasyDutch/Hide_Whitelist.txt ***
 gratisaftehalen.nl#@#.ads-image
+koorenstem.be#@#.ad-wrapper
+koorenstem.be#@#.ad__sidebar
 adorss.nl,ajaxrss.nl,arsenalrss.nl,blockchainvandaag.com,cambuurrss.nl,casinoreport.nl,cryptobelegging.com,cryptotoekomst.com,damesvoetbalrss.nl,dartsrss.nl,fcbarcelonarss.nl,fczwollerss.nl,feyenoordrss.nl,formula1report.com,formule1rss.nl,fultimateteam.com,gamblingreport.nl,gokkastenrss.nl,graafschaprss.nl,groningenrss.nl,heraclesrss.nl,mvvrss.nl,nacrss.nl,onlinebingorss.nl,onlinecasinorss.nl,onlinegamesrss.nl,onlinegokkenrss.nl,onlinekraslotenrss.nl,onlinepokerrss.nl,onlinerouletterss.nl,oranjerss.nl,psvreport.nl,psvrss.nl,rodarss.nl,spartarss.nl,sportweddenrss.nl,twenterss.nl,utrechtrss.nl,vergelijkbookmakers.nl,vitesserss.nl,voetbalnieuwsrss.be,voetbalnieuwsrss.nl,voetbalnotering.nl,voetbalsnafu.nl,voetbalweddenrss.nl,voetbalwedtipsrss.nl,willem2rss.nl#@#.top-ads-block
 mechanisatiemarkt.nl#@#.advert-container
 mechanisatiemarkt.nl#@#.advert-title

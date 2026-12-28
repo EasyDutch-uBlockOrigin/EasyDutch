@@ -1,7 +1,31 @@
 ! Title: Block Resources
 ! Description: Filters to block specific URLs on Dutch websites
-! Last updated: Sat, 12 Dec 2026 08:37:17 +0000
+! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
 !
+! 2026-12-29
+||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
+||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
+||wijkkrantzuid.nl/wp-content/uploads/*.gif$image
+||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
+! 2026-12-28
+||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
+||strijen.info/wp-content/uploads/*/advertentie$image
+||strijen.info/wp-content/uploads/*/banner$image
+||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
+||hoekschnieuws.nl/wp-content/banners/$image
+||hoekschnieuws.nl/wp-content/uploads/*/banner$image
+||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
+||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
+||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
+||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
+||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
+||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
+/i/banners/*$image,domain=nederland.fm|radio.be|radio.nl
+||voetbalrotterdam.nl/wp-content/themes/*/assets/img/banners/*$image
 ! 2026-12-12
 ||broadcastmagazine.nl/wp-content/uploads/*banner$image
 ||broadcastmagazine.nl/wp-content/uploads/*700x150$image
@@ -75,47 +99,24 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ! 2026-05-19
 ||fokstatic.nl/fp/global/*adshield.js$domain=fok.nl
 ! 2026-05-14
-||wp.com/www.orgelnieuws.nl/wp-content/uploads/*banner$image,domain=orgelnieuws.nl
-||dknieuws.nl/wp-content/uploads/*/*_dknieuws*.jpg$image
-||dknieuws.nl/wp-content/uploads/*/*banner$image
-||dknieuws.nl/wp-content/uploads/*/*.gif$image
 ||oisterwijknieuws.nl/wp-content/uploads/*/*-140.$image
-||oisterwijknieuws.nl/wp-content/uploads/*/adverteer-hier$image
 ||oisterwijknieuws.nl/wp-content/uploads/2026/04/vlinder.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/03/engelen.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/03/eventgoodz.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/01/boogaers.jpg
 ||rtvlansingerland.nl/wp-content/uploads/*/*reclame$image
-||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
-||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
-||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
 ||genemuidenactueel.nl/app/uploads/*/*banner$image
 ||genemuidenactueel.nl/app/uploads/*/*.gif$image
-||genemuidenactueel.nl/app/uploads/2025/02/mulder-jumbo-def.jpg$image
-||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
-||strijen.info/wp-content/uploads/*/advertentie$image
-||strijen.info/wp-content/uploads/*/banner$image
-||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
-||hoekschnieuws.nl/wp-content/uploads/*/banner$image
-||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
-||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
-||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
-||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
-||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
-||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
-||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
-||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
 ||omroepalmere.nl/wp-content/uploads/*/advertentie$image
 ||omroepalmere.nl/wp-content/uploads/*/*banner$image
 ||omroepalmere.nl/wp-content/uploads/*.gif$image
 ! 2026-05-09
-||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
 ||accountancyvanmorgen.nl/wp-content/uploads/sites/*/*-week-$image
 /wp-content/uploads/*/*.gif$domain=minimumloon.nl
 ||dewestkrant.nl/wp-content/uploads/*/*Banner$image
 ||dewestkrant.nl/wp-content/uploads/*/*.gif$image
 ! 2026-05-08
-||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_$image
+||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_*.gif$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/*/WhatsApp-Image$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/2023/07/*.gif$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/2023/07/Martin-Koopman-Eibergen.png$image
@@ -125,13 +126,9 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||static.fd.nl/assets/fdmg-ads/
 ||beveiligingnieuws.nl/wp-content/uploads/*/*.gif$image
 ||beveiligingnieuws.nl/wp-content/uploads/*/*banner$image
-||nederland.fm/i/banners/
-||radio.be/i/banners/
-||radio.nl/i/banners/
 ||floranews.com/img/banner/$image
 ||fruitteeltonline.nl/images/slideshows/*.gif$image
 ! 2026-04-28
-||voetbalindebollenstreek.nl/wp-content/uploads/*/banner$image
 ||persberichten.com/*.gif$image
 ||smartmag.theme-sphere.com/classic/wp-content/uploads/*/ad-block.png$image,domain=hollywoodhuizen.nl
 ! 2026-04-25

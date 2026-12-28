@@ -1,0 +1,76 @@
+diff name:easydutch lines:75 checksum:8454e1b089
+d2 1
+a2 1
+! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
+d4 1
+a4 1
+! Diff-Path: patches/2026.12.28.648.patch#easydutch
+a133 22
+||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
+||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
+||wijkkrantzuid.nl/wp-content/uploads/*.gif$image
+||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
+||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
+||strijen.info/wp-content/uploads/*/advertentie$image
+||strijen.info/wp-content/uploads/*/banner$image
+||strijen.info/wp-content/uploads/$image,domain=hoekschnieuws.nl
+||hoekschnieuws.nl/wp-content/banners/$image
+||hoekschnieuws.nl/wp-content/uploads/*/banner$image
+||hoekschnieuws.nl/wp-content/uploads/*/Schermafbeelding-2014-10-$image
+||hoekschnieuws.nl/wp-content/uploads/*/*logo*.*.$image
+||hoekschnieuws.nl/wp-content/uploads/2015/01/6446228.jpg
+||hoekschnieuws.nl/wp-content/uploads/2016/07/spiritual.jpg
+||hoekschnieuws.nl/wp-content/uploads/2017/09/afvalbox-297x300.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2017/10/kleur_04-300x300.png
+||hoekschnieuws.nl/wp-content/uploads/2023/05/striensche-scaled.jpg.webp
+||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
+/i/banners/*$image,domain=nederland.fm|radio.be|radio.nl
+||voetbalrotterdam.nl/wp-content/themes/*/assets/img/banners/*$image
+d186 4
+d191 1
+d197 3
+d202 14
+d219 1
+d224 1
+a224 1
+||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_*.gif$image
+d233 3
+d238 1
+a492 24
+deoudrotterdammer.nl##[id^="netta-"]
+wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
+orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
+ecommercenews.nl##.ldrtop
+ecommercenews.nl##.sidebar > .widget:has(.square-banners)
+ecommercenews.nl##[class$="_ad"]
+hoekschnieuws.nl,strijen.info##body > center:has(img)
+hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
+strijen.info##.g
+hoekschnieuws.nl##.rb-section:has(div[style="box-sizing:border-box; width:100%; border:none; padding:0; margin:0;"])
+hoekschnieuws.nl,strijen.info##.rbct > a > img
+nederland.fm,radio.be,radio.nl##body > div[id^="takeover"]
+nederland.fm,radio.be,radio.nl###xbt
+nederland.fm,radio.be,radio.nl###leaderboardbg
+nieuwsfiets.nu##.wpb_raw_code:has([aria-label^="Advert"]) + .w-separator
+voetbalrotterdam.nl##.home-banner-scroller
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##body > div:has(> div[data-aa-adunit])
+autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##center:has(> div[data-aa-adunit])
+autobahn.eu,elegance.nl,gezondnu.nl,happyinshape.nl,wielerrevue.nl,panorama.nl,playboy.nl,nouveau.nl,upcoming.nl###SHOWHEROES_VIDEO_PLAYER_TARGET:upward(.showheroes-unit)
+tipsenweetjes.nl##.advertisement-component
+tipsenweetjes.nl##article hr.advertisement-line
+tipsenweetjes.nl##article hr.advertisement-line ~ .advertising-label
+tipsenweetjes.nl##.sticky-footer-ad-box
+tipsenweetjes.nl##div[data-aa-adunit]
+d734 9
+d749 4
+d768 5
+d775 1
+d779 5
+d878 1
+d1163 1
+d1233 1
+a1409 2
+koorenstem.be#@#.ad-wrapper
+koorenstem.be#@#.ad__sidebar
