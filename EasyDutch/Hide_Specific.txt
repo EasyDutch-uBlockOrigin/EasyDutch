@@ -2,6 +2,8 @@
 ! Description: Filters for hiding elements on specific Dutch websites
 ! Last updated: %timestamp%
 !
+! 2026-12-28
+voetbalrotterdam.nl##.home-banner-scroller
 ! 2026-12-27
 ! Pijper Media
 autobahn.eu,beaumonde.nl,dingenvoorvrouwen.nl,elegance.nl,golfersmagazine.nl,gezondnu.nl,grazia.nl,happyinshape.nl,marieclaire.nl,nautique.nl,noorderland.nl,nouveau.nl,panorama.nl,playboy.nl,revu.nl,upcoming.nl,wielerrevue.nl,zeilen.nl##body > div:has(> div[data-aa-adunit])
@@ -350,7 +352,6 @@ nieuwsfiets.nu##.wpb_raw_code:has(.a2t-link) + .w-separator
 fruitteeltonline.nl##[class^="slideshow"]:upward(1)
 fruitteeltonline.nl##body > div#gallery:has(> a[onclick*="Uitgaande Links"])
 ! 2026-04-28
-voetbalrotterdam.nl##.lshowcase-logos
 groningsnieuws.nl###posts .in-feed
 hollywoodhuizen.nl##.adsbygoogle:upward(div:not([id]))
 hollywoodhuizen.nl##[id^="taboola"]:upward(div:not([id]))
