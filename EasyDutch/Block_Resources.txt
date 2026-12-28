@@ -118,7 +118,7 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||dewestkrant.nl/wp-content/uploads/*/*Banner$image
 ||dewestkrant.nl/wp-content/uploads/*/*.gif$image
 ! 2026-05-08
-||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_$image
+||nieuwsuitberkelland.nl/wp-content/uploads/*/IMG_*.gif$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/*/WhatsApp-Image$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/2023/07/*.gif$image
 ||nieuwsuitberkelland.nl/wp-content/uploads/2023/07/Martin-Koopman-Eibergen.png$image
