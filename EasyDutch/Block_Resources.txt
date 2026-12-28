@@ -3,6 +3,7 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-28
+||wijkkrantzuid.nl/wp-content/uploads/*.gif$image
 ||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
 ||strijen.info/wp-content/uploads/*/advertentie$image
 ||strijen.info/wp-content/uploads/*/banner$image
@@ -107,7 +108,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||omroepalmere.nl/wp-content/uploads/*/*banner$image
 ||omroepalmere.nl/wp-content/uploads/*.gif$image
 ! 2026-05-09
-||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
 ||accountancyvanmorgen.nl/wp-content/uploads/sites/*/*-week-$image
 /wp-content/uploads/*/*.gif$domain=minimumloon.nl
 ||dewestkrant.nl/wp-content/uploads/*/*Banner$image
