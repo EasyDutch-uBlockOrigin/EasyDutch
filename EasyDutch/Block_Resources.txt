@@ -3,6 +3,10 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-29
+||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
+||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
+||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
 ||wijkkrantzuid.nl/wp-content/uploads/*.gif$image
 ||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
 ! 2026-12-28
@@ -101,9 +105,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ||oisterwijknieuws.nl/wp-content/uploads/2026/03/eventgoodz.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/01/boogaers.jpg
 ||rtvlansingerland.nl/wp-content/uploads/*/*reclame$image
-||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
-||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
-||deoudrotterdammer.nl/wp-content/uploads/*/DOR-Advertentie$image
 ||genemuidenactueel.nl/app/uploads/*/*banner$image
 ||genemuidenactueel.nl/app/uploads/*/*.gif$image
 ||omroepalmere.nl/wp-content/uploads/*/advertentie$image
