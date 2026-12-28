@@ -3,6 +3,9 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-28
+nederland.fm,radio.be,radio.nl##body > div[id^="takeover"]
+nederland.fm,radio.be,radio.nl###xbt
+nederland.fm,radio.be,radio.nl###leaderboardbg
 nieuwsfiets.nu##.wpb_raw_code:has([aria-label^="Advert"]) + .w-separator
 voetbalrotterdam.nl##.home-banner-scroller
 ! 2026-12-27
@@ -346,9 +349,6 @@ nieuwsuitberkelland.nl##.elementor-widget-container:has([class*="-advert"])
 nl-nieuwsonline.nl##[id^="custom_html"]:has(img[src*="a.impactradius-go.com"])
 beveiligingnieuws.nl##.sr-partners:upward(div:has(h2))
 beveiligingnieuws.nl##.sr-premium-partners
-nederland.fm,radio.be,radio.nl##body> div[id^="takeover"]
-radio.be,radio.nl###bannerbg
-radio.be,radio.nl###leaderboardbg
 fruitteeltonline.nl##[class^="slideshow"]:upward(1)
 fruitteeltonline.nl##body > div#gallery:has(> a[onclick*="Uitgaande Links"])
 ! 2026-04-28
