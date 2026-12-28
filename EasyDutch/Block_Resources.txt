@@ -92,7 +92,6 @@ avrotros.nl,bnnvara.nl,eo.nl,npo.nl,npodoc.nl,npokennis.nl,vpro.nl##+js(json-pru
 ! 2026-05-19
 ||fokstatic.nl/fp/global/*adshield.js$domain=fok.nl
 ! 2026-05-14
-||wp.com/www.orgelnieuws.nl/wp-content/uploads/*banner$image,domain=orgelnieuws.nl
 ||oisterwijknieuws.nl/wp-content/uploads/*/*-140.$image
 ||oisterwijknieuws.nl/wp-content/uploads/2026/04/vlinder.png
 ||oisterwijknieuws.nl/wp-content/uploads/2026/03/engelen.png
