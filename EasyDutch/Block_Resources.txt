@@ -2,8 +2,10 @@
 ! Description: Filters to block specific URLs on Dutch websites
 ! Last updated: %timestamp%
 !
-! 2026-12-28
+! 2026-12-29
 ||wijkkrantzuid.nl/wp-content/uploads/*.gif$image
+||wijkkrantzuid.nl/wp-content/uploads/2021/02/$image
+! 2026-12-28
 ||hoekschnieuws.nl/wp-content/uploads/$image,domain=strijen.info
 ||strijen.info/wp-content/uploads/*/advertentie$image
 ||strijen.info/wp-content/uploads/*/banner$image
