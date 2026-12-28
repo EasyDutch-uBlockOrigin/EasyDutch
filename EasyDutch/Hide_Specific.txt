@@ -3,6 +3,11 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-28
+hoekschnieuws.nl,strijen.info##body > center:has(img)
+hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
+strijen.info##.g
+hoekschnieuws.nl##.rb-section:has(div[style="box-sizing:border-box; width:100%; border:none; padding:0; margin:0;"])
+hoekschnieuws.nl,strijen.info##.rbct > a > img
 nederland.fm,radio.be,radio.nl##body > div[id^="takeover"]
 nederland.fm,radio.be,radio.nl###xbt
 nederland.fm,radio.be,radio.nl###leaderboardbg
@@ -328,10 +333,6 @@ juf-milou.nl##div[id^="content"]:not(:has(a[href^="index.php?"])):not(:has-text(
 oisterwijknieuws.nl##.vc_widget_sidebar .widget:has(img)
 oisterwijknieuws.nl##.tdi_42.vc_row.td-pb-row
 genemuidenactueel.nl##.ads
-hoekschnieuws.nl,strijen.info##body > center:has(img)
-hoekschnieuws.nl,strijen.info##.g
-hoekschnieuws.nl,strijen.info##.rbct > a > img
-hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
 ! 2026-05-08
 welingelichtekringen.nl###end_of_article:upward(.raw-html-component)
 welingelichtekringen.nl##[id^="div-gpt-ad"]:upward(.raw-html-component)
