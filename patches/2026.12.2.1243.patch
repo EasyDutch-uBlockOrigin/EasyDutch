@@ -1,11 +1,11 @@
-diff name:easydutch lines:119 checksum:8454e1b089
+diff name:easydutch lines:120 checksum:1b8fcf9bd2
 d2 1
 a2 1
-! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
+! Last updated: Mon, 28 Dec 2026 20:53:56 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.28.648.patch#easydutch
-a133 25
+! Diff-Path: patches/2026.12.28.1253.patch#easydutch
+a133 26
 ||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
 ||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
 ||deoudrotterdammer.nl/wp-content/uploads/*/*.gif$image
@@ -31,6 +31,7 @@ a133 25
 ||broadcastmagazine.nl/wp-content/uploads/*banner$image
 ||broadcastmagazine.nl/wp-content/uploads/*700x150$image
 ||storage.pubble.nl/*/adnetwork/$3p,image
+||storage.pubble.cloud/assets/static/js/pubble/pubble.serve.min.js
 d183 4
 d188 1
 d194 3

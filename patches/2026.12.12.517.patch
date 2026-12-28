@@ -1,10 +1,10 @@
-diff name:easydutch lines:83 checksum:8454e1b089
+diff name:easydutch lines:85 checksum:1b8fcf9bd2
 d2 1
 a2 1
-! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
+! Last updated: Mon, 28 Dec 2026 20:53:56 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.28.648.patch#easydutch
+! Diff-Path: patches/2026.12.28.1253.patch#easydutch
 a133 22
 ||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
 ||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
@@ -28,6 +28,8 @@ a133 22
 ||hoekschnieuws.nl/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-21-at-17.32.26.jpeg
 /i/banners/*$image,domain=nederland.fm|radio.be|radio.nl
 ||voetbalrotterdam.nl/wp-content/themes/*/assets/img/banners/*$image
+a136 1
+||storage.pubble.cloud/assets/static/js/pubble/pubble.serve.min.js
 d186 4
 d191 1
 d197 3

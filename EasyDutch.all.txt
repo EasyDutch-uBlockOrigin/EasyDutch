@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Mon, 28 Dec 2026 10:48:57 +0000
+! Last updated: Mon, 28 Dec 2026 20:53:56 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.12.28.648.patch#easydutch
+! Diff-Path: patches/2026.12.28.1253.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -156,6 +156,7 @@ _advertentieleaderboardhome.
 ||broadcastmagazine.nl/wp-content/uploads/*banner$image
 ||broadcastmagazine.nl/wp-content/uploads/*700x150$image
 ||storage.pubble.nl/*/adnetwork/$3p,image
+||storage.pubble.cloud/assets/static/js/pubble/pubble.serve.min.js
 ||ad.cw/AdvertisementImages$image,domain=ad.cw|antilliaansdagblad.com
 ||online-radio.nl/images/banner$image,1p
 ||rotterdam-nesselande.nl/nieuws/zuidplas/rotterdam/nesselande/*/ezgif-*.gif$image
