@@ -3,6 +3,9 @@
 ! Last updated: %timestamp%
 !
 ! 2026-12-28
+ecommercenews.nl##.ldrtop
+ecommercenews.nl##.sidebar > .widget:has(.square-banners)
+ecommercenews.nl##[class$="_ad"]
 hoekschnieuws.nl,strijen.info##body > center:has(img)
 hoekschnieuws.nl,strijen.info##.widget-heading:has-text(/advert/i)
 strijen.info##.g
@@ -321,10 +324,6 @@ luisterradio.fm##div.max-w-full:has-text(Adv)
 orgelnieuws.nl##.mh-widget:has(.g)
 orgelnieuws.nl##.g
 grootnieuwsradio.nl##[class^="Ads-module-"]:nth-of-type(1):upward(section):not(:has(article))
-ecommercenews.nl##.ldrtop
-ecommercenews.nl##.sidebar > .widget-image-content-button:not(:has(a[href*="ecommercenews.nl"]))
-ecommercenews.nl##.widget-partners:has([data-track-click*="banner_ad"])
-ecommercenews.nl##[class$="_ad"]
 jmonline.nl##.content_blok_reclame
 juf-milou.nl##.adverteerdersblok
 juf-milou.nl##div[id^="content"]:not(:has(a[href^="index.php?"])):not(:has-text(/\b/i))
