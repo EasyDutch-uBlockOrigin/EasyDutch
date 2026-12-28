@@ -323,7 +323,6 @@ luisterradio.fm##div.max-w-full:has-text(Adv)
 ! 2026-05-14
 orgelnieuws.nl##.mh-widget:has(.g)
 orgelnieuws.nl##.g
-grootnieuwsradio.nl##[class^="Ads-module-"]:nth-of-type(1):upward(section):not(:has(article))
 jmonline.nl##.content_blok_reclame
 juf-milou.nl##.adverteerdersblok
 juf-milou.nl##div[id^="content"]:not(:has(a[href^="index.php?"])):not(:has-text(/\b/i))
