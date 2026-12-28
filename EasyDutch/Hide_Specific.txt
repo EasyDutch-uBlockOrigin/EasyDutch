@@ -2,8 +2,10 @@
 ! Description: Filters for hiding elements on specific Dutch websites
 ! Last updated: %timestamp%
 !
-! 2026-12-28
+! 2026-12-29
+deoudrotterdammer.nl##[id^="netta-"]
 wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
+! 2026-12-28
 orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
 ecommercenews.nl##.ldrtop
 ecommercenews.nl##.sidebar > .widget:has(.square-banners)
@@ -472,7 +474,6 @@ zeelandnet.nl##.as__bottom-banner
 ! 2026-04-05
 sportuitslagen.org##.advert
 folderz.nl##[class^="add_"]:has(> .advert)
-deoudrotterdammer.nl##[id^="netta-"]
 ! Digitaal Dagblad B.V.
 albrandswaardsdagblad.nl,barendrechtsdagblad.nl,dagblad010.nl,dagblad070.nl,goudsdagblad.nl,ridderkerksdagblad.nl,rijswijksdagblad.nl,voorburgsdagblad.nl,zoetermeersdagblad.nl##.advrow
 albrandswaardsdagblad.nl,barendrechtsdagblad.nl,dagblad010.nl,dagblad070.nl,goudsdagblad.nl,ridderkerksdagblad.nl,rijswijksdagblad.nl,voorburgsdagblad.nl,zoetermeersdagblad.nl##.ddbad_wrapper
