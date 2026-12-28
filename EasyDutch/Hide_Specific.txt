@@ -325,8 +325,6 @@ ecommercenews.nl##.ldrtop
 ecommercenews.nl##.sidebar > .widget-image-content-button:not(:has(a[href*="ecommercenews.nl"]))
 ecommercenews.nl##.widget-partners:has([data-track-click*="banner_ad"])
 ecommercenews.nl##[class$="_ad"]
-dknieuws.nl##.elementor-widget-container:has([id^="dknie-"])
-dknieuws.nl##.dknie-widget
 jmonline.nl##.content_blok_reclame
 juf-milou.nl##.adverteerdersblok
 juf-milou.nl##div[id^="content"]:not(:has(a[href^="index.php?"])):not(:has-text(/\b/i))
