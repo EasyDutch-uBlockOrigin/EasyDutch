@@ -1,10 +1,10 @@
-diff name:easydutch lines:119 checksum:1b8fcf9bd2
+diff name:easydutch lines:123 checksum:4f84066047
 d2 1
 a2 1
-! Last updated: Mon, 28 Dec 2026 20:53:56 +0000
+! Last updated: Fri, 01 Jan 2027 15:44:35 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.28.1253.patch#easydutch
+! Diff-Path: patches/2027.1.1.944.patch#easydutch
 a133 26
 ||deoudrotterdammer.nl/wp-content/uploads/*_adv$image
 ||deoudrotterdammer.nl/wp-content/uploads/*/*banner$image
@@ -46,7 +46,9 @@ d239 1
 d265 1
 a468 1
 @@||storage.pubble.nl/*/adnetwork/*_full.jpg$image,domain=aaltenvooruit.nl|de-band.nl|achterhoeknieuwswinterswijk.nl|doetinchemsvizier.nl|geldersepost.nl|montferlandjournaal.nl|contactnoord.nl|contactmidden.nl|contactzuid.nl|achterhoeknieuwsborculoruurlo.nl|achterhoeknieuwseibergenneede.nl|contactzutphen.nl|berkelbode.nl|elna.nl|groenlosegids.nl
-a490 52
+a490 54
+112meldkamer.nl##div[style="min-height: 250px;"]:has-text(Advert):has(div[id^="112meldkamer.nl-in"])
+112meldkamer.nl##div[class^="ros_"]
 deoudrotterdammer.nl##[id^="netta-"]
 wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
 orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
@@ -118,3 +120,5 @@ d1267 1
 a1404 2
 koorenstem.be#@#.ad-wrapper
 koorenstem.be#@#.ad__sidebar
+a1409 1
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]

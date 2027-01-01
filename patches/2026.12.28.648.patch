@@ -1,9 +1,14 @@
-diff name:easydutch lines:8 checksum:1b8fcf9bd2
+diff name:easydutch lines:13 checksum:4f84066047
 d2 1
 a2 1
-! Last updated: Mon, 28 Dec 2026 20:53:56 +0000
+! Last updated: Fri, 01 Jan 2027 15:44:35 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.28.1253.patch#easydutch
+! Diff-Path: patches/2027.1.1.944.patch#easydutch
 a158 1
 ||storage.pubble.cloud/assets/static/js/pubble/pubble.serve.min.js
+a487 2
+112meldkamer.nl##div[style="min-height: 250px;"]:has-text(Advert):has(div[id^="112meldkamer.nl-in"])
+112meldkamer.nl##div[class^="ros_"]
+a1408 1
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]

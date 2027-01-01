@@ -1,10 +1,10 @@
-diff name:easydutch lines:128 checksum:1b8fcf9bd2
+diff name:easydutch lines:132 checksum:4f84066047
 d2 1
 a2 1
-! Last updated: Mon, 28 Dec 2026 20:53:56 +0000
+! Last updated: Fri, 01 Jan 2027 15:44:35 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.28.1253.patch#easydutch
+! Diff-Path: patches/2027.1.1.944.patch#easydutch
 d77 1
 d100 1
 a135 26
@@ -50,7 +50,9 @@ d393 1
 d452 1
 a472 1
 @@||storage.pubble.nl/*/adnetwork/*_full.jpg$image,domain=aaltenvooruit.nl|de-band.nl|achterhoeknieuwswinterswijk.nl|doetinchemsvizier.nl|geldersepost.nl|montferlandjournaal.nl|contactnoord.nl|contactmidden.nl|contactzuid.nl|achterhoeknieuwsborculoruurlo.nl|achterhoeknieuwseibergenneede.nl|contactzutphen.nl|berkelbode.nl|elna.nl|groenlosegids.nl
-a494 53
+a494 55
+112meldkamer.nl##div[style="min-height: 250px;"]:has-text(Advert):has(div[id^="112meldkamer.nl-in"])
+112meldkamer.nl##div[class^="ros_"]
 deoudrotterdammer.nl##[id^="netta-"]
 wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
 orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
@@ -124,6 +126,8 @@ d1384 1
 a1408 2
 koorenstem.be#@#.ad-wrapper
 koorenstem.be#@#.ad__sidebar
+a1413 1
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]
 d1449 1
 a1449 1
 /wp-content/uploads/*.gif$image,domain=geilverlangen.nl|lekkerewebcams.nl|onderdanigeman.nl|outdoor-sex.nl|poldersexverhalen.nl|seksmet.nl|seksreclame.nl|sexmeid.nl|sexmetvrouwen.nl|sproeiendekutjes.nl|thekinkyweb.nl|tiener-sexverhalen.nl|tubelight.nl|wraaksex.nl|zinomteneuken.nl

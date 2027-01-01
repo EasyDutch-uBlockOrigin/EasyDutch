@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Mon, 28 Dec 2026 20:53:56 +0000
+! Last updated: Fri, 01 Jan 2027 15:44:35 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.12.28.1253.patch#easydutch
+! Diff-Path: patches/2027.1.1.944.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -486,6 +486,8 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ##.sixpack__advertisement-tile
 ##.adv-tekst
 ! *** EasyDutch:EasyDutch/Hide_Specific.txt ***
+112meldkamer.nl##div[style="min-height: 250px;"]:has-text(Advert):has(div[id^="112meldkamer.nl-in"])
+112meldkamer.nl##div[class^="ros_"]
 deoudrotterdammer.nl##[id^="netta-"]
 wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
 orgelnieuws.nl##.mh-widget:has-text(/Advertentie/i)
@@ -1407,6 +1409,7 @@ mechanisatiemarkt.nl#@#.advert-container
 mechanisatiemarkt.nl#@#.advert-title
 mechanisatiemarkt.nl#@#.advertiser
 ! *** EasyDutch:EasyDutch/Anti-Adblock.txt ***
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]
 citaten.net##+js(acis, checkshame)
 looopings.nl##+js(acis, matchMedia, updateAdblockMelding)
 ||cdn.btmessage.com/script/$redirect=noop.js,domain=sikkom.nl

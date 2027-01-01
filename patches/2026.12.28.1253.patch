@@ -1,0 +1,12 @@
+diff name:easydutch lines:11 checksum:4f84066047
+d2 1
+a2 1
+! Last updated: Fri, 01 Jan 2027 15:44:35 +0000
+d4 1
+a4 1
+! Diff-Path: patches/2027.1.1.944.patch#easydutch
+a488 2
+112meldkamer.nl##div[style="min-height: 250px;"]:has-text(Advert):has(div[id^="112meldkamer.nl-in"])
+112meldkamer.nl##div[class^="ros_"]
+a1409 1
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]
