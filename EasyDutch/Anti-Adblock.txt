@@ -2,6 +2,8 @@
 ! Description: Filters for anti-adblock on Dutch websites
 ! Last updated: %timestamp%
 !
+! 2027-01-01
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]
 ! 2026-10-29
 citaten.net##+js(acis, checkshame)
 ! 2026-10-18
