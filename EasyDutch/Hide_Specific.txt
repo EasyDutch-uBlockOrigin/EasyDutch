@@ -3,7 +3,7 @@
 ! Last updated: %timestamp%
 !
 ! 2027-01-01
-112meldkamer.nl##div[style="min-height: 250px;"]:has(div[id^="112meldkamer.nl-infeed-"])
+112meldkamer.nl##div[style="min-height: 250px;"]:has-text(Advert):has(div[id^="112meldkamer.nl-in"])
 112meldkamer.nl##div[class^="ros_"]
 ! 2026-12-29
 deoudrotterdammer.nl##[id^="netta-"]
