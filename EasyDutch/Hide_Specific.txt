@@ -2,6 +2,9 @@
 ! Description: Filters for hiding elements on specific Dutch websites
 ! Last updated: %timestamp%
 !
+! 2027-01-01
+112meldkamer.nl##div[style="min-height: 250px;"]:has(div[id^="112meldkamer.nl-infeed-"])
+112meldkamer.nl##div[class^="ros_"]
 ! 2026-12-29
 deoudrotterdammer.nl##[id^="netta-"]
 wijkkrantzuid.nl##.widget_media_image:not(:has(a[href^="https://wijkkrantzuid.nl"]))
